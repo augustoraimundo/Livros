@@ -1,0 +1,265 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.background{
+    background-image: url(../img/pessoas-img/imagem-01.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.tema{
+    position: absolute;
+    top: 30%;
+    margin: auto;
+    text-align: center;
+    width: 100%;
+}
+
+.tema h1{
+    font-size: 10rem;
+}
+
+.tema input{
+    width: 700px;
+    padding: 12px;
+    outline: none;
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
+    text-align: center;
+}
+
+.tema img{
+    position: absolute;
+    left: 25%;
+    width: 20px;
+    margin-top: 12px;
+}
+
+.background{
+    height: 610px;
+}
+
+.section-01{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    top: 80%;
+}
+
+.section-02{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 10rem;
+}
+
+.section-02 ul li{
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 65px;
+}
+
+.section-02 ul li::before{
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 3px;
+  background-color: rgb(108, 99, 255);
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.section-01 div{
+    z-index: 5000;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.208);
+    padding: 40px;
+}
+.livro{
+    width: 500px;
+}
+.quem{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 90px;
+}
+
+.quem div{
+    width: 600px;
+    line-height: 26px;
+}
+
+.titulo{
+    margin-top: 5rem;
+}
+
+.perlo{
+    width: 300px;
+    background-color:rgb(255, 250, 245);
+    height: 100vh;
+    position: fixed;
+    z-index: 900;
+    top: 0;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    display: none;
+    animation: left .5s forwards;
+}
+
+.activo.perlo{
+    display: block;
+}
+
+@keyframes left {
+    from{
+        opacity: 0;
+        transform: translate3d(-30px, 0px, 0px);
+    }
+    
+    to{
+        opacity: 1;
+        transform: translate3d(0,0,0);
+    }
+}
+
+.perlo .grey{
+    background-color: #eee;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    border-radius: 0px 0px 20px 20px;
+}
+
+.perlo h5{
+    font-weight: 600;
+}
+
+.perlo .grey2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    margin-left: 30px;
+    margin-top: 50px;
+}
+
+.grey2 div{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+
+.grey2 a{
+    margin-left: 10px;
+}
+.pessoa{
+    width: 50px;
+}
+
+.pessoa2{
+    width: 20px;
+    margin-bottom: 30px;
+}
+@media (max-width: 750px) {
+    .general_formatting {
+        margin: 50px auto;
+    }
+
+    .quem{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        margin-top: 90px;
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .quem div{
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+        line-height: 26px;
+    }
+
+    .quem h1{
+        margin-left: 0px;
+    }
+
+    .livro{
+        width: 300px;
+    }
+
+    .tema h1{
+        margin-top: -3rem;
+        font-size: 2rem;
+    }
+
+    .tema input{
+        width:80%;
+        padding: 8px;
+        outline: none;
+        border-radius: 20px;
+        border: none;
+        font-size: 15px;
+        text-align: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .tema img{
+        position: absolute;
+        left: 15%;
+        width: 20px;
+        margin-top: 11px;
+    }
+
+    .section-02{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 2rem;
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .mapa{
+        width: 100%;
+    }
+    
+    .background{
+        background-image: url(../img/pessoas-img/imagem-01.jpg);
+        background-size: cover;
+        background-attachment: scroll;
+        background-repeat: no-repeat;
+        width: 100%;
+    }
+
+    .background{
+        height: 250px;
+        width: 100%;
+    }
+    #download_presentation {
+        margin-left: -39rem;
+    }
+
+}

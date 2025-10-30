@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="livros.css">
+    <link rel="stylesheet" href="comprado.css">
+    <title>BookStore</title>
+    <link rel="shortcut icon" href="./img/icon/book_icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/home_page/header.css">
+    <link rel="stylesheet" href="./css/home_page/presentation.css">
+    <link rel="stylesheet" href="./css/home_page/nav_categories.css">
+    <link rel="stylesheet" href="./css/home_page/slider_multiple_items.css">
+    <link rel="stylesheet" href="./css/home_page/who_we_are.css">
+    <link rel="stylesheet" href="./css/home_page/localization.css">
+    <link rel="stylesheet" href="./css/home_page/download.css">
+    <link rel="stylesheet" href="./css/home_page/footer.css">
+    <link rel="stylesheet" href="./css/styles_global.css">
+    <link rel="manifest" href="manifest.json" />
+</head>
+<section class="bloco">
+    <div>
+        <h1>Muito obrigado!</h1>
+        <p>O livro agora é seu, agradecemos a perferencia. 
+            <br><strong>Boa leitura</strong></p>
+            <button class="btn">Ler livro</button>
+           
+    </div>
+</section>
+<body>
+    <header id="header">
+        <a id="logo" href="./index.html">
+            <img src="./img/icon/book_icon.svg" alt="Ícone da loja">
+            <span class="tema-01">Bookstore</span>
+        </a>
+        <nav id="nav">
+            <button aria-label="Abrir Menu" id="btn_mobile" aria-haspopup="true" aria-controls="menu"
+                aria-expanded="false">
+                <span id="hamburger"></span>
+            </button>
+
+            <ul id="menu" role="menu">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="#nav_categories">Categorias</a></li>
+                <li><a href="#slider_multiple_items">Livros</a></li>
+            </ul>
+        </nav>
+      
+        <div id="search_entry">
+            <input class="input" type="text" placeholder="Pesquise livros" pattern=".+" required />
+            <button class="submit_lente" type="submit">
+                <img src="./img/icon/magnifying_glass_icon.svg" alt="ícone de lupa">
+            </button>
+        </div>
+
+        <div id="icones_header">
+            <a href="">
+                <div id="user_login">
+                    <img src="./img/icon/user_login.svg" alt="Ícone de login da conta">
+                </div>
+            </a>
+
+            <div id="heart_icon">
+                <img src="./img/icon/heart_icon.svg" alt="Ícone dos favoritos">
+            </div>
+
+            <div id="shopping_cart">
+                <img src="./img/icon/shopping_cart_icon.svg" alt="Ícone de carrinho de compra">
+                <span>R$ 0,00</span>
+            </div>
+        </div>
+
+    </header>
+    <header>
+        <nav id="nav">
+            <ul id="menu" role="menu">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="#nav_categories">Categorias</a></li>
+                <li><a href="#slider_multiple_items">Livros</a></li>
+                <li><a href="#localization">Localização</a></li>
+            </ul>
+        </nav>
+        <div class="background">
+            <div  class="tema">
+                <h1>BookStore</h1>
+                <div>
+                <img src="img/pessoas-img/search-icon.png" alt="">
+                <input type="search" name="" id="" placeholder="procurar livro"> 
+                </div>
+                </div>
+        </div>
+    </header>
+    <div class="perlo">
+        <div class="grey">
+            <img class="pessoa" src="img/icon/user_login.svg" alt="">
+            <h5>NomeCliente</h5>
+            <h5>EmailCliente</h5>
+        </div>
+        <div class="grey2">
+            <div>
+            <img src="img/pessoas-img/livros.png" alt="" class="pessoa2">
+                <a href="livros.html"><p>Meus livros</p></a>
+            </div>
+            <div>
+            <img src="img/pessoas-img/carro.png" alt="" class="pessoa2">
+            <a href="compras.html"><p>Minhas compras</p></a>
+            </div>
+            <div>
+                <img src="img/pessoas-img/sair.png" alt="" class="pessoa2">
+                <a href=""><p>Sair</p></a>
+            </div>
+        </div>
+    </div>
+    <main>
+        <nav id="nav_categories">
+            <div class="titulo">
+               
+            </div>  
+            </nav>
+          
+            <div id="slider_multiple_items">
+                <div class="carousel_container general_formatting">
+                    <div class="carousel_inner">
+                        <div class="track">
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img class="book" src="./img/book_cover/livro_do_Mil_Ao_Milhão.png"
+                                            alt="Capa do livro do Mil ao Milhão">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 34,90</span>
+                                        <span class="price">R$ 29,90</span>
+                                        <span class="booksTitle">Do Mil ao Milhão</span>
+                                        <span class="author">Nigro Thiago</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img class="book" src="./img/book_cover/ansiedade_como_enfrentar_o_mal_do_seculo.jpg"
+                                            alt="Capa do livro Ansiedade como enfretar o mal do século">
+                                    </div>
+                                    <div class="info">
+                                        <span class="price">R$ 16,90</span>
+                                        <span class="booksTitle">Ansiedade: Como Enfrentar O Mal Do Século</span>
+                                        <span class="author">Augusto Cruy</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/uma_breve_historia_do_tempo.jpg"
+                                            alt="Capa do livro uma breve história do tempo">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 49,90</span>
+                                        <span class="price">R$ 38,90</span>
+                                        <span class="booksTitle">Uma Breve História do Tempo</span>
+                                        <span class="author">Stephen Hawking</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_diario_de_anne_frank.jpg"
+                                            alt="Capa do livro o diário de Anne Frank">
+                                    </div>
+                                    <div class="info">
+                                        <span class="price">R$ 40,90</span>
+                                        <span class="booksTitle">O Diário de Anne Frank</span>
+                                        <span class="author">Anne Frank</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/codigo_limpo.jpg" alt="Capa do livro código limpo">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 55,90</span>
+                                        <span class="price">R$ 48,90</span>
+                                        <span class="booksTitle">Código limpo - Habilidades práticas do Agile Software</span>
+                                        <span class="author">Robert Cecil Martin</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_homem_mais_rico_da_babilonia.jpg"
+                                            alt="Capa do livro o homem mais rico da babilônia">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 29,90</span>
+                                        <span class="price">R$ 24,90</span>
+                                        <span class="booksTitle">O Homem Mais Rico da Babilônia</span>
+                                        <span class="author"> George S</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_poder_do_habito.jpg" alt="Capa do livro o poder do hábito">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 64,90</span>
+                                        <span class="price">R$ 55,90</span>
+                                        <span class="booksTitle">O Poder do Hábito </span>
+                                        <span class="author">Charles Duhigg</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/star_wars_phasma.jpg" alt="Livro do star wars phasna">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 54,90</span>
+                                        <span class="price">R$ 42,90</span>
+                                        <span class="booksTitle">Star Wars - Phasma</span>
+                                        <span class="author"> Dawson, Delilah S</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nav">
+                        <button class="prev">
+                            <img src="./img/icon/left_arrow_icon.svg" alt="ícone de seta para o lado  direito">
+                        </button>
+                        <button class="next">
+                            <img src="./img/icon/right_arrow_icon.svg" alt="ícone de seta para o lado  esquerdo">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        
+            <div id="slider_multiple_items1">
+                <h1>Mais Populares</h1>
+                <div class="carousel_container carousel_container1">
+                    <div class="carousel_inner">
+                        <div class="track track1">
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_morro_dos_ventos_uivantes.jpg"
+                                            alt="Capa do livro o morro dos ventos uivantes">
+                                    </div>
+                                    <div class="info">
+                                        <span class="price">R$ 44,90</span>
+                                        <span class="booksTitle">O morro dos ventos uivantes</span>
+                                        <span class="author">Emily Brontë</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_milagre_da_manha.jpg"
+                                            alt="Capa do livro O milagre da manhã">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 39,90</span>
+                                        <span class="price">R$ 32,90</span>
+                                        <span class="booksTitle">O milagre da manhã</span>
+                                        <span class="author">Hal Elrod</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/mais_esperto_que_o_diabo.jpg"
+                                            alt="Capa do livro Mais esperto que o Diabo">
+                                    </div>
+                                    <div class="info">
+                                        <span class="price">R$ 19,90</span>
+                                        <span class="booksTitle">Mais esperto que o Diabo</span>
+                                        <span class="author">Nigro Thiago</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/a_revolucao_dos_bichos.jpg"
+                                            alt="Capa do livro A revolução dos bichos">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 29,90</span>
+                                        <span class="price">R$ 25,90</span>
+                                        <span class="booksTitle">A revolução dos bichos</span>
+                                        <span class="author">George Orwell</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/a_coragem_de_ser_imperfeito.jpg"
+                                            alt="Capa do livro A coragem de ser imperfeito">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 39,90</span>
+                                        <span class="price">R$ 31,90</span>
+                                        <span class="booksTitle">A coragem de ser imperfeito</span>
+                                        <span class="author">Brené Brown</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/mindset_a_nova_psicologia_do_sucesso.jpg"
+                                            alt="Capa do livro Mindset: A nova psicologia do sucesso,">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 49,90</span>
+                                        <span class="price">R$ 43,90</span>
+                                        <span class="booksTitle">Mindset: A nova psicologia do sucesso</span>
+                                        <span class="author">Carol S. Dweck</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/o_conto_da_aia.jpg" alt="Capa do livro O conto da aia">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 69,90</span>
+                                        <span class="price">R$ 59,90</span>
+                                        <span class="booksTitle">O conto da aia</span>
+                                        <span class="author">Margaret Atwood</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card_container">
+                                <div class="card">
+                                    <div class="img">
+                                        <img src="./img/book_cover/essencialismo_a_disciplinada_busca.jpg"
+                                            alt="Capa do livro Essencialismo: A disciplinada busca">
+                                    </div>
+                                    <div class="info">
+                                        <span class="old_price">R$ 49,90</span>
+                                        <span class="price">R$ 37,90</span>
+                                        <span class="booksTitle">Essencialismo: A disciplinada busca</span>
+                                        <span class="author">Greg Mckeown</span>
+                                    </div>
+                                    <div class="footerCard">
+                                        <a href="/">SAIBA MAIS</a>
+                                        <img class="addToFavoritesIcon" src="./img/icon/heart_icon.svg"
+                                            alt="Icone de adicionar aos favoritos">
+                                        <img class="shopping_cart_icon" src="./img/icon/shopping_cart_icon.svg"
+                                            alt="Icone de Carrinho de compra">
+                                    </div>
+                                </div>
+                            </div>
+        
+                        </div>
+                    </div>
+                    <div class="nav">
+                        <button class="prev prev1">
+                            <img src="./img/icon/left_arrow_icon.svg" alt="ícone de seta para o lado  direito">
+                        </button>
+                        <button class="next next1">
+                            <img src="./img/icon/right_arrow_icon.svg" alt="ícone de seta para o lado  esquerdo">
+                        </button>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+        <footer>
+            <div>
+                <hr>
+            </div>
+            <div id="text_footer">
+                <div id="div_msg">
+                    <div id="img_footer">
+                        <img src="./img/icon/book_white_icon.svg" alt="logo">
+                        <p>Bookstore</p>
+                    </div>
+                    <p>Os Livros nos dão asas para voar a lugares altos, supreendentes e inesquecíveis</p>
+                </div>
+                <div class="links_footer">
+                    <h1> Links Rápidos</h1>
+                    <ul>
+                        <li>
+                            <a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Sobre nós</a>
+                        </li>
+                        <li>
+                            <a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Serviços</a>
+                        </li>
+                        <li>
+                            <a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Projetos</a>
+                        </li>
+                        <li>
+                            <a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita"> Nosso
+                                time</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="links_footer">
+                    <h1>Links Rápidos</h1>
+                    <ul>
+                        <li><a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita"> Contate
+                                - Nos</a></li>
+                        <li><a href="/">
+                                <img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Blog</a>
+                        </li>
+                        <li><a href="/"><img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Nossa localização</a></li>
+                        <li><a href="/"><img src="./img/icon/angle-double-right.svg" alt="Ícone de dupla seta para direita">
+                                Entrega</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="social_networks">
+                <img src="./img/icon/icon_youtube.svg" alt="Ícone do youtube">
+                <img src="./img/icon/icon_instagram.svg" alt="Ícone do instragram">
+                <img src="./img/icon/icon_facebook.svg" alt="Ícone do facebook">
+                <img src="./img/icon/icon_twitter.svg" alt="Ícone do twitter">
+            </div>
+        </footer>
+        <script src="./js/header.js"></script>
+        <script src="./js/slider_multiple_items.js"></script>
+    
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+        <script>
+            new window.VLibras.Widget('https://vlibras.gov.br/app');
+        </script>
+        <script src="novo.js"></script>
+        <script src="comprado.js"></script>
+</body>
+</html>
